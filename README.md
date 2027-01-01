@@ -107,4 +107,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Code-With-Sakshi/LeetCode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Code-With-Sakshi/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
